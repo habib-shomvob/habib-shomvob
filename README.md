@@ -18,17 +18,12 @@
   <img src="https://skillicons.dev/icons?i=ts,js,php,java,dart,react,nextjs,redux,tailwind,flutter,nestjs,laravel,nodejs,express,spring,postgres,mysql,mongodb,docker,git,postman,figma&perline=11" alt="TypeScript, JavaScript, PHP, Java, Dart, React, Next.js, Redux, Tailwind CSS, Flutter, NestJS, Laravel, Node.js, Express, Spring Boot, PostgreSQL, MySQL, MongoDB, Docker, Git, Postman, Figma" />
 </p>
 
-## 💼 Experience
+## 📊 GitHub stats
 
-| Role | Company | Period |
-| --- | --- | --- |
-| **Software Engineer** | Shomvob | Jul 2026 – Present |
-| **Software Engineer (Contract)** | Codegres | Jan 2026 – Jul 2026 |
-| **Full-Stack Software Engineer** | Hypersrot Technologies | May 2023 – Sep 2025 |
-| **Frontend Developer Intern** | Hypersrot Technologies | Jan 2022 – Apr 2023 |
-| **Frontend Engineer Intern** | Swedit Pte. Ltd. | Apr 2021 – Jul 2021 |
-
-My personal projects and contribution history are on [habib610](https://github.com/habib610).
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=habib-shomvob&theme=react" alt="GitHub stars, commits, pull requests and issues" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=habib-shomvob&theme=react" alt="Top languages by repository" />
+</p>
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:20232a,50:155e75,100:22b8cf" alt="" />
